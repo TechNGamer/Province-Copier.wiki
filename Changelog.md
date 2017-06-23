@@ -1,4 +1,8 @@
 # Changelog for Province Copier
+* 2.1.1 (Pre Release state):
+  * Created a new tab program called Comparer.
+  * Reworked progress bar handling.
+  * Moved to a 3 number versioning system instead of Visual Studio's 4 numbers.
 * 2.0.1.1:
   * Overhauled the program.
   * Organized .java files.
